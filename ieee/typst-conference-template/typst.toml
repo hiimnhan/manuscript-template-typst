@@ -1,0 +1,14 @@
+[package]
+name = "ieee-conference"
+version = "0.1.0"
+entrypoint = "ieee.typ"
+authors = ["nhanncv <vinhnhan1999bc@gmail.com>"]
+license = "MIT"
+description = "IEEE conference paper template (Typst port of IEEEtran conference class)."
+categories = ["paper"]
+keywords = ["ieee", "conference", "academic", "paper"]
+
+[template]
+path = "template"
+entrypoint = "main.typ"
+thumbnail = "thumbnail.png"

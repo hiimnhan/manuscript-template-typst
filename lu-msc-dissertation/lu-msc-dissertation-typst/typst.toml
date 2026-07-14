@@ -1,0 +1,11 @@
+[package]
+name = "lu-msc-dissertation"
+version = "0.1.0"
+entrypoint = "lib.typ"
+authors = ["nhanncv <vinhnhan1999bc@gmail.com>"]
+license = "MIT"
+description = "MSc dissertation at Lancaster University SCC."
+
+[template]
+path = "template"
+entrypoint = "main.typ"
